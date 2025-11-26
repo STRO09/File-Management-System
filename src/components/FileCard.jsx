@@ -41,7 +41,7 @@ const FileCard = ({ file, onDelete, deleting }) => {
 
     return (
         <div className="file-card">
-            {renderPreview()}
+            <div> {renderPreview()}</div>
 
             <div className="file-info">
                 <h3 className="file-name" title={file.originalName}>
